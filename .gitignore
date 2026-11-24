@@ -1,0 +1,20 @@
+.dart_tool/
+build/
+.flutter-plugins*
+.packages
+node_modules/
+.env*
+!.env.example
+.secret.local
+.firebase/
+*.log
+android/local.properties
+*.jks
+key.properties
+
+# Local IDE settings and Firebase credentials
+*.iml
+.idea/
+.firebaserc
+service-account*.json
+*firebase-adminsdk*.json

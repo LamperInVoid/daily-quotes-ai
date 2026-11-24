@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: valid category
+ok 1 - valid category
+  ---
+  duration_ms: 1.823791
+  type: 'test'
+  ...
+# Subtest: invalid category
+ok 2 - invalid category
+  ---
+  duration_ms: 0.366333
+  type: 'test'
+  ...
+# Subtest: quote trim
+ok 3 - quote trim
+  ---
+  duration_ms: 0.225374
+  type: 'test'
+  ...
+# Subtest: reject empty
+ok 4 - reject empty
+  ---
+  duration_ms: 3.193479
+  type: 'test'
+  ...
+# Subtest: reject oversized
+ok 5 - reject oversized
+  ---
+  duration_ms: 0.903849
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 139.138091
